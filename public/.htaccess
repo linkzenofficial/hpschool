@@ -1,0 +1,35 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Enforce HTTPS and canonical non-www domain (hpschool.in)
+  RewriteCond %{HTTP_HOST} ^www\.hpschool\.in$ [NC]
+  RewriteRule ^(.*)$ https://hpschool.in/$1 [R=301,L]
+
+  # Redirect /horizon-public-school alias cleanly to root for SEO canonicalization
+  RewriteRule ^horizon-public-school/?$ / [R=301,L]
+
+  # Never rewrite real files, directories, sync.php, or cms-sync assets
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # SPA fallback for React Router routes so Googlebot gets HTTP 200 on all pages
+  RewriteRule ^ index.html [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Keep HTML and synced JSON fresh
+  <FilesMatch "\.(html|json)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+
+  # Long-term cache for fingerprinted Vite assets
+  <FilesMatch "\.(js|css|png|jpg|jpeg|webp|svg|woff2)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript application/json image/svg+xml
+</IfModule>

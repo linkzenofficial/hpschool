@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- Royal Blue Gradients -->
+    <linearGradient id="royalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2b5c" />
+      <stop offset="50%" stop-color="#143e7e" />
+      <stop offset="100%" stop-color="#091d3e" />
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e4da1" />
+      <stop offset="100%" stop-color="#0b244d" />
+    </linearGradient>
+
+    <!-- Golden Gradients -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082" />
+      <stop offset="30%" stop-color="#FFB300" />
+      <stop offset="70%" stop-color="#FFA000" />
+      <stop offset="100%" stop-color="#FF8F00" />
+    </linearGradient>
+    <linearGradient id="goldLightGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9C4" />
+      <stop offset="50%" stop-color="#FFD54F" />
+      <stop offset="100%" stop-color="#FFB300" />
+    </linearGradient>
+
+    <!-- Filters for 3D depth and glow -->
+    <filter id="dropShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#051226" flood-opacity="0.4" />
+    </filter>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Outer Ring with Gold Border -->
+  <circle cx="250" cy="250" r="236" fill="url(#royalGrad)" stroke="url(#goldGrad)" stroke-width="10" filter="url(#dropShadow)" />
+  <circle cx="250" cy="250" r="222" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6,4" opacity="0.6" />
+  <circle cx="250" cy="250" r="214" fill="none" stroke="url(#goldGrad)" stroke-width="3" />
+
+  <!-- Circular Text Path -->
+  <path id="textCircleTop" d="M 70,250 A 180,180 0 0,1 430,250" fill="none" />
+  <path id="textCircleBottom" d="M 430,250 A 180,180 0 0,1 70,250" fill="none" />
+
+  <text fill="url(#goldLightGrad)" font-family="'Cinzel', 'Times New Roman', Georgia, serif" font-size="28" font-weight="800" letter-spacing="3" text-anchor="middle">
+    <textPath href="#textCircleTop" startOffset="50%">
+      HORIZON PUBLIC SCHOOL
+    </textPath>
+  </text>
+
+  <text fill="#FFFFFF" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="5" text-anchor="middle" opacity="0.95">
+    <textPath href="#textCircleBottom" startOffset="50%">
+      ★ BARPETA, ASSAM ★
+    </textPath>
+  </text>
+
+  <!-- Laurel Wreath Leaves (Left and Right) -->
+  <g fill="url(#goldGrad)">
+    <!-- Left Leaves -->
+    <path d="M 120,240 C 110,210 130,190 145,195 C 135,210 130,230 120,240 Z" opacity="0.9"/>
+    <path d="M 105,270 C 90,250 105,230 122,238 C 115,252 110,265 105,270 Z" opacity="0.9"/>
+    <path d="M 110,305 C 95,290 105,270 125,275 C 120,290 115,300 110,305 Z" opacity="0.9"/>
+    <path d="M 125,340 C 110,330 115,310 135,312 C 132,328 128,335 125,340 Z" opacity="0.9"/>
+    <!-- Right Leaves -->
+    <path d="M 380,240 C 390,210 370,190 355,195 C 365,210 370,230 380,240 Z" opacity="0.9"/>
+    <path d="M 395,270 C 410,250 395,230 378,238 C 385,252 390,265 395,270 Z" opacity="0.9"/>
+    <path d="M 390,305 C 405,290 395,270 375,275 C 380,290 385,300 390,305 Z" opacity="0.9"/>
+    <path d="M 375,340 C 390,330 385,310 365,312 C 368,328 372,335 375,340 Z" opacity="0.9"/>
+  </g>
+
+  <!-- Central Shield -->
+  <g filter="url(#dropShadow)">
+    <path d="M 170,165 
+             L 330,165 
+             C 330,255 315,315 250,355 
+             C 185,315 170,255 170,165 Z" 
+          fill="url(#shieldGrad)" 
+          stroke="url(#goldGrad)" 
+          stroke-width="5" />
+    <path d="M 178,172 
+             L 322,172 
+             C 322,250 308,306 250,344 
+             C 192,306 178,250 178,172 Z" 
+          fill="none" 
+          stroke="#FFFFFF" 
+          stroke-width="1.5" 
+          opacity="0.4" />
+  </g>
+
+  <!-- Sun Horizon Graphic inside shield -->
+  <clipPath id="shieldInnerClip">
+    <path d="M 175,170 L 325,170 C 325,250 310,310 250,350 C 190,310 175,250 175,170 Z" />
+  </clipPath>
+
+  <g clip-path="url(#shieldInnerClip)">
+    <!-- Sky Background -->
+    <rect x="170" y="165" width="160" height="95" fill="#0b2c63" />
+    
+    <!-- Sunburst Rays -->
+    <g stroke="url(#goldGrad)" stroke-width="2.5" opacity="0.7">
+      <line x1="250" y1="230" x2="250" y2="175" />
+      <line x1="250" y1="230" x2="215" y2="180" />
+      <line x1="250" y1="230" x2="285" y2="180" />
+      <line x1="250" y1="230" x2="185" y2="198" />
+      <line x1="250" y1="230" x2="315" y2="198" />
+      <line x1="250" y1="230" x2="180" y2="225" />
+      <line x1="250" y1="230" x2="320" y2="225" />
+    </g>
+
+    <!-- Rising Sun on the Horizon -->
+    <circle cx="250" cy="235" r="28" fill="url(#goldLightGrad)" filter="url(#softGlow)" />
+    <!-- Horizon Line -->
+    <line x1="170" y1="235" x2="330" y2="235" stroke="url(#goldGrad)" stroke-width="3" />
+  </g>
+
+  <!-- Open Book of Wisdom -->
+  <g transform="translate(250, 260) scale(0.95)" filter="url(#dropShadow)">
+    <!-- Left Page -->
+    <path d="M -5,15 C -25,-2 -55,-2 -70,5 L -70,38 C -55,30 -25,30 -5,48 Z" fill="#FFFFFF" stroke="#0f2b5c" stroke-width="1.5" />
+    <!-- Right Page -->
+    <path d="M 5,15 C 25,-2 55,-2 70,5 L 70,38 C 55,30 25,30 5,48 Z" fill="#FFFFFF" stroke="#0f2b5c" stroke-width="1.5" />
+    <!-- Book Spine & Details -->
+    <path d="M 0,16 L 0,48" stroke="url(#goldGrad)" stroke-width="3" />
+    <!-- Lines on Pages -->
+    <line x1="-60" y1="14" x2="-15" y2="22" stroke="#1e3a8a" stroke-width="1.5" stroke-dasharray="2,3" opacity="0.6"/>
+    <line x1="-60" y1="23" x2="-15" y2="31" stroke="#1e3a8a" stroke-width="1.5" stroke-dasharray="2,3" opacity="0.6"/>
+    <line x1="15" y1="22" x2="60" y2="14" stroke="#1e3a8a" stroke-width="1.5" stroke-dasharray="2,3" opacity="0.6"/>
+    <line x1="15" y1="31" x2="60" y2="23" stroke="#1e3a8a" stroke-width="1.5" stroke-dasharray="2,3" opacity="0.6"/>
+  </g>
+
+  <!-- Flaming Torch of Knowledge Center Top of Book -->
+  <g transform="translate(250, 248) scale(0.85)">
+    <!-- Torch Handle -->
+    <path d="M -4,15 L 4,15 L 2,30 L -2,30 Z" fill="url(#goldGrad)" stroke="#78350f" stroke-width="1" />
+    <path d="M -7,15 C -7,10 7,10 7,15 Z" fill="#f59e0b" />
+    <!-- Flame -->
+    <path d="M 0,-15 C 10,-4 8,4 3,8 C -3,11 -8,6 -7,-1 C -7,-6 -2,-10 0,-15 Z" fill="url(#goldLightGrad)" />
+    <path d="M 0,-8 C 4,-2 3,3 1,5 C -2,7 -4,4 -3,1 C -3,-2 -1,-5 0,-8 Z" fill="#EF4444" />
+  </g>
+
+  <!-- Bottom Banner Ribbon -->
+  <g filter="url(#dropShadow)" transform="translate(0, 360)">
+    <!-- Ribbon Ends -->
+    <path d="M 120,40 L 95,20 L 120,0 L 150,20 Z" fill="#B45309" stroke="url(#goldGrad)" stroke-width="2"/>
+    <path d="M 380,40 L 405,20 L 380,0 L 350,20 Z" fill="#B45309" stroke="url(#goldGrad)" stroke-width="2"/>
+    <!-- Ribbon Center Body -->
+    <path d="M 135,5 C 200,22 300,22 365,5 L 375,42 C 300,58 200,58 125,42 Z" fill="url(#goldGrad)" stroke="#FFFFFF" stroke-width="1.5" />
+    <!-- Ribbon Text -->
+    <text x="250" y="36" fill="#0B2545" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="14" font-weight="900" letter-spacing="2" text-anchor="middle">
+      ESTD. 2026 • LIGHT &amp; WISDOM
+    </text>
+  </g>
+
+  <!-- Stars of Excellence -->
+  <g fill="url(#goldLightGrad)">
+    <polygon points="250,115 253,123 261,123 255,128 257,136 250,131 243,136 245,128 239,123 247,123" />
+    <polygon points="225,125 227,131 233,131 228,135 230,141 225,137 220,141 222,135 217,131 223,131" opacity="0.8" />
+    <polygon points="275,125 277,131 283,131 278,135 280,141 275,137 270,141 272,135 267,131 273,131" opacity="0.8" />
+  </g>
+</svg>

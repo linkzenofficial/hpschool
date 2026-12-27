@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="goldHGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="50%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+
+  <!-- Crest Icon scaled on left -->
+  <g transform="translate(10, 5) scale(0.22)">
+    <circle cx="250" cy="250" r="236" fill="#0f2b5c" stroke="#f59e0b" stroke-width="12" />
+    <circle cx="250" cy="250" r="218" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6,4" opacity="0.6" />
+    
+    <!-- Shield -->
+    <path d="M 170,165 L 330,165 C 330,255 315,315 250,355 C 185,315 170,255 170,165 Z" fill="#1e4da1" stroke="#fbbf24" stroke-width="6" />
+    
+    <!-- Rising Sun -->
+    <circle cx="250" cy="235" r="28" fill="#FBBF24" />
+    <line x1="170" y1="235" x2="330" y2="235" stroke="#FFFFFF" stroke-width="3" />
+    
+    <!-- Open Book -->
+    <path d="M 245,275 C 225,260 195,260 180,267 L 180,300 C 195,292 225,292 245,310 Z" fill="#FFFFFF" stroke="#0f2b5c" stroke-width="2" />
+    <path d="M 255,275 C 275,260 305,260 320,267 L 320,300 C 305,292 275,292 255,310 Z" fill="#FFFFFF" stroke="#0f2b5c" stroke-width="2" />
+
+    <!-- Ribbon -->
+    <path d="M 135,365 C 200,382 300,382 365,365 L 375,402 C 300,418 200,418 125,402 Z" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2" />
+    <text x="250" y="396" fill="#0A1E38" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="20" font-weight="900" text-anchor="middle">
+      ESTD. 2026
+    </text>
+  </g>
+
+  <!-- Typography on Right -->
+  <g transform="translate(130, 20)">
+    <!-- School Name -->
+    <text x="0" y="32" font-family="'Cinzel', 'Times New Roman', Georgia, serif" font-size="30" font-weight="900" letter-spacing="1.5" fill="#0F2B5C">
+      HORIZON
+    </text>
+    <text x="175" y="32" font-family="'Cinzel', 'Times New Roman', Georgia, serif" font-size="30" font-weight="900" letter-spacing="1.5" fill="#D97706">
+      PUBLIC SCHOOL
+    </text>
+
+    <!-- Subtitle / Type -->
+    <text x="2" y="58" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.5" fill="#1E40AF">
+      RESIDENTIAL CUM DAY BOARDING ENGLISH MEDIUM SCHOOL
+    </text>
+
+    <!-- Location & Badge -->
+    <text x="2" y="78" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="12" font-weight="600" fill="#64748B">
+      Garia Chatala, Barpeta, Assam – 781312 • Estd. 2026
+    </text>
+  </g>
+</svg>
+

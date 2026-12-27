@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Allow: /cms-sync/media/
+
+Disallow: /sync.php
+Disallow: /sync.example.php
+Disallow: /cms-sync/*.json
+
+Sitemap: https://hpschool.in/sitemap.xml
